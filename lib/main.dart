@@ -10,11 +10,11 @@ void main() async {
   if (Firebase.apps.isEmpty) {
     await Firebase.initializeApp(
       options: const FirebaseOptions(
-        apiKey: "AIzaSyBojReRSfJ9fgldCibH1XL6XHPYNR042ik",
-        appId: "com.example.advisor_app",
-        messagingSenderId: "174696503681",
-        projectId: "styleai-93d10",
-        storageBucket: "styleai-93d10.firebasestorage.app",
+        apiKey: "",
+        appId: "",
+        messagingSenderId: "",
+        projectId: "",
+        storageBucket: "",
       ),
     );
   }
