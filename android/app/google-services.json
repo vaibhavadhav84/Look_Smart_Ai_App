@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "174696503681",
+    "project_id": "styleai-93d10",
+    "storage_bucket": "styleai-93d10.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:174696503681:android:83f41cb8739d35d0a83080",
+        "android_client_info": {
+          "package_name": "com.example.advisor_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "174696503681-pqd029jeddk5ea8s0ie6mjvbfu6bfksc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBojReRSfJ9fgldCibH1XL6XHPYNR042ik"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "174696503681-pqd029jeddk5ea8s0ie6mjvbfu6bfksc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
