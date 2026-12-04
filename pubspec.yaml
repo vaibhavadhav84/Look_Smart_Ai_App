@@ -37,7 +37,6 @@ dependencies:
   dio: ^5.9.0
   flutter_image_compress: ^2.4.0
   palette_generator: ^0.3.3+7
-  google_ml_kit: ^0.20.0
   google_mlkit_face_detection: ^0.13.1
   razorpay_flutter: ^1.4.0
   fluttertoast: ^8.2.14

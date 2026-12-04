@@ -6,20 +6,24 @@ import 'package:flutter_dotenv/flutter_dotenv.dart';
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  //  Initialize Firebase
+  // Initialize Firebase using native platform config (e.g. google-services.json)
   if (Firebase.apps.isEmpty) {
-    await Firebase.initializeApp(
-      options: const FirebaseOptions(
-        apiKey: "",
-        appId: "",
-        messagingSenderId: "",
-        projectId: "",
-        storageBucket: "",
-      ),
-    );
+    try {
+      await Firebase.initializeApp();
+    } on FirebaseException catch (e) {
+      if (e.code != 'duplicate-app') {
+        debugPrint('Firebase initialization error: ${e.message}');
+      }
+    } catch (e) {
+      debugPrint('Firebase initialization error: $e');
+    }
   }
 
-  await dotenv.load(fileName: ".env");
+  try {
+    await dotenv.load(fileName: ".env");
+  } catch (e) {
+    debugPrint('dotenv load warning: $e');
+  }
   runApp(const MainApp());
 }
 
