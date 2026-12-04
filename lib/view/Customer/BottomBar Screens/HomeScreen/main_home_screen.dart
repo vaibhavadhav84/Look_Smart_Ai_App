@@ -906,7 +906,7 @@ class _MainHomeScreenState extends State<MainHomeScreen>
   Widget _buildSuggestionsDropdown() {
     return SizeTransition(
       sizeFactor: _fadeAnimation,
-      axisAlignment: -1.0,
+      alignment: Alignment.topCenter,
       child: FadeTransition(
         opacity: _fadeAnimation,
         child: SlideTransition(

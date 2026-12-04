@@ -388,19 +388,17 @@ class _AddEditProductFirebaseState extends State<AddEditProductFirebase> {
                                   // Price Field - Takes 40% width on larger screens
                                   Expanded(
                                     flex: 2,
-                                    child: Container(
-                                      child: TextField(
-                                        controller: _priceCtr,
-                                        keyboardType: TextInputType.number,
-                                        style: const TextStyle(
-                                          color: Colors.white,
-                                          fontSize: 16,
-                                          fontWeight: FontWeight.w500,
-                                        ),
-                                        decoration: _inputDecoration(
-                                          'Price (₹)',
-                                          Icons.currency_rupee,
-                                        ),
+                                    child: TextField(
+                                      controller: _priceCtr,
+                                      keyboardType: TextInputType.number,
+                                      style: const TextStyle(
+                                        color: Colors.white,
+                                        fontSize: 16,
+                                        fontWeight: FontWeight.w500,
+                                      ),
+                                      decoration: _inputDecoration(
+                                        'Price (₹)',
+                                        Icons.currency_rupee,
                                       ),
                                     ),
                                   ),
@@ -408,41 +406,39 @@ class _AddEditProductFirebaseState extends State<AddEditProductFirebase> {
                                   // Category Dropdown - Takes 60% width on larger screens
                                   Expanded(
                                     flex: 3,
-                                    child: Container(
-                                      child: DropdownButtonFormField<String>(
-                                        initialValue: category,
-                                        dropdownColor: const Color(0xFF2C5364),
-                                        style: const TextStyle(
-                                          color: Colors.white,
-                                          fontSize: 16,
-                                        ),
-                                        items:
-                                            [
-                                                  'Jeans',
-                                                  'Shirts',
-                                                  'T-Shirts',
-                                                  'Hoodies',
-                                                  'Others',
-                                                ]
-                                                .map(
-                                                  (e) => DropdownMenuItem(
-                                                    value: e,
-                                                    child: Text(
-                                                      e,
-                                                      style: const TextStyle(
-                                                        color: Colors.white,
-                                                      ),
+                                    child: DropdownButtonFormField<String>(
+                                      initialValue: category,
+                                      dropdownColor: const Color(0xFF2C5364),
+                                      style: const TextStyle(
+                                        color: Colors.white,
+                                        fontSize: 16,
+                                      ),
+                                      items:
+                                          [
+                                                'Jeans',
+                                                'Shirts',
+                                                'T-Shirts',
+                                                'Hoodies',
+                                                'Others',
+                                              ]
+                                              .map(
+                                                (e) => DropdownMenuItem(
+                                                  value: e,
+                                                  child: Text(
+                                                    e,
+                                                    style: const TextStyle(
+                                                      color: Colors.white,
                                                     ),
                                                   ),
-                                                )
-                                                .toList(),
-                                        onChanged: (v) => setState(
-                                          () => category = v ?? category,
-                                        ),
-                                        decoration: _inputDecoration(
-                                          'Category',
-                                          Icons.category,
-                                        ),
+                                                ),
+                                              )
+                                              .toList(),
+                                      onChanged: (v) => setState(
+                                        () => category = v ?? category,
+                                      ),
+                                      decoration: _inputDecoration(
+                                        'Category',
+                                        Icons.category,
                                       ),
                                     ),
                                   ),

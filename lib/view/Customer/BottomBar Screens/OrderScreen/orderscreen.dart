@@ -239,11 +239,11 @@ class _OrderScreenState extends State<OrderScreen>
           return status.contains('delivered');
         }).length;
 
-        final totalSpent = orders.fold<double>(0.0, (sum, order) {
+        final totalSpent = orders.fold<double>(0.0, (totalSum, order) {
           final data = order.data() as Map<String, dynamic>;
           final total = (data['total'] ?? data['pricing']?['total'] ?? 0)
               .toDouble();
-          return sum + total;
+          return totalSum + total;
         });
 
         return Container(

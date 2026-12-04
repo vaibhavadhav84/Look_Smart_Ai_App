@@ -249,7 +249,7 @@ class _ShopOrderHistoryPageState extends State<ShopOrderHistoryPage>
 • Shop Owner: ${currentUserId.substring(0, 8)}...
 • My Products: ${myProductIds.length}
 • Orders Found: ${allOrders.length}
-• Total Revenue: ₹${allOrders.fold(0.0, (sum, order) => sum + (order['myTotal'] ?? 0.0)).toStringAsFixed(2)}
+• Total Revenue: ₹${allOrders.fold(0.0, (totalSum, order) => totalSum + (order['myTotal'] ?? 0.0)).toStringAsFixed(2)}
         ''';
       });
 
@@ -308,7 +308,7 @@ class _ShopOrderHistoryPageState extends State<ShopOrderHistoryPage>
   Widget _buildEnhancedAppBar() {
     final totalRevenue = orders.fold(
       0.0,
-      (sum, order) => sum + (order['myTotal'] ?? 0.0),
+      (totalSum, order) => totalSum + (order['myTotal'] ?? 0.0),
     );
 
     return Container(

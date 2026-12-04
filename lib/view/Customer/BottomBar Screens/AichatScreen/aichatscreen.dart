@@ -294,6 +294,21 @@ class _AIChatScreenState extends State<AIChatScreen>
     // ───── END UPDATE ─────
 
     try {
+      final apiKey = dotenv.env['GEMINI_API_KEY']?.trim() ?? '';
+      if (apiKey.isEmpty) {
+        setState(() {
+          messages.add({
+            "role": "ai",
+            "text":
+                "⚠️ Gemini API key is not configured. Add GEMINI_API_KEY to .env to enable AI chat.",
+            "ts": DateTime.now().toIso8601String(),
+          });
+        });
+        _saveMessageToFirestore(messages.last);
+        await _saveLocalState();
+        return;
+      }
+
       final url = Uri.parse(
         "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=$apiKey",
       );
