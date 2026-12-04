@@ -5,8 +5,8 @@
 // gestures. You can also use WidgetTester to find child widgets in the widget
 // tree, read text, and verify that the values of widget properties are correct.
 
-import 'package:advisor_app/Auth_Services/ai_service.dart';
-import 'package:advisor_app/view/Customer/BottomBar%20Screens/AI%20Tools%20Screen/screen/grooming_tips_screen.dart';
+import 'package:advisor_app/core/services/ai_service.dart';
+import 'package:advisor_app/features/customer/ai_tools/screens/grooming_tips_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
